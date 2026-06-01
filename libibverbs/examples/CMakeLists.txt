@@ -30,3 +30,6 @@ target_link_libraries(ibv_ud_pingpong LINK_PRIVATE ibverbs ibverbs_tools)
 
 rdma_executable(ibv_xsrq_pingpong xsrq_pingpong.c)
 target_link_libraries(ibv_xsrq_pingpong LINK_PRIVATE ibverbs ibverbs_tools)
+
+rdma_executable(ibv_rc_pingpong_mlx5 rc_pingpong_mlx5.c)
+target_link_libraries(ibv_rc_pingpong_mlx5 LINK_PRIVATE ibverbs mlx5)
